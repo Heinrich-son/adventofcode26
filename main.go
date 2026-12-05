@@ -20,9 +20,9 @@ func runChallenge(input string) {
 	switch input {
 	case "1":
 		challenge1()
-	/*case "2":
-		runC2()
-	case "3":
+	case "2":
+		challenge2()
+	/*case "3":
 		runC3()
 	case "4":
 		runC4()
@@ -43,6 +43,6 @@ func runChallenge(input string) {
 	case "12":
 		runC12()*/
 	default:
-		challenge1()
+		challenge2()
 	}
 }

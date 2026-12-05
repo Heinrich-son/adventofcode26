@@ -9,7 +9,7 @@ import (
 )
 
 func challenge1() {
-	idSlice := readFile("challenge1.txt", mapInput)
+	idSlice := readFile("challenge1.txt", mapChallenge1)
 	idMap := createMap(idSlice)
 	mostCommonProduct := calcCommonIds(idMap)
 	leastCommontProduct := calcLeastIds(idMap)
@@ -17,7 +17,7 @@ func challenge1() {
 	fmt.Println(leastCommontProduct)
 }
 
-func mapInput(content []byte) []int {
+func mapChallenge1(content []byte) []int {
 	NEWLINE := '\n'
 
 	values := make([]int, 0, 100)
